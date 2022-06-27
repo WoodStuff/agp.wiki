@@ -1,2 +1,21 @@
 * Main files
+  * [Main page structure](index.html)
   * [main.js](main.js)
+  * [saving.js](saving.js)
+  * [functions.js](functions.js)
+  * [Player.js](Player.js)
+  * [calcstats.js](calcstats.js)
+* Feature files
+  * [enemy.js](enemy.js)
+    * [battle.js](battle.js)
+  * [area.js](area.js)
+    * [areabattle.js](areabattle.js)
+  * [shop.js](shop.js)
+  * [rbu.js](rbu.js)
+* List documentation
+  * [Enemies](Enemies)
+  * [Areas](Areas)
+  * [Shop items](Items)
+  * [Buffs & RBs](Buffs)
+  * [Swords](Swords)
+  * [Shields](Shields)
