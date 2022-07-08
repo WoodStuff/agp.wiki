@@ -1,4 +1,4 @@
-The functions.js file is related to global functions (ones that do not change player data). Currently, there are 6 functions in it:
+The [functions.js](https://github.com/WoodStuff/agp/blob/main/js/functions.js) file is related to global functions (ones that do not change player data). Currently, there are 6 functions in it:
 
 # `bool chance(int ch)`
 Returns true with a `ch`% chance. `ch` is a number between 0 and 100, not 0 and 1.
