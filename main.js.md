@@ -1,4 +1,4 @@
-The main.js page mainly controls the general aspects of the game.
+The [main.js](https://github.com/WoodStuff/agp/blob/main/js/main.js) page mainly controls the general aspects of the game.
 # Variables
 * Player **player:** The player's stats.
 * string[] **decimalstats:** All the properties here become converted into decimals on game load.
