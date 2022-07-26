@@ -26,6 +26,7 @@ the enemy's attack, they just get 1 damage dealt to them.
 * **inArea:** If the player is currently exploring an area. Includes if the player is battling enemies.
 * **TBA:** Time between attack turns in battles.
 * **TBM:** Time between moving squares while in an area.
+* **areaReward:** By how much currency and XP gains are divided from enemies in areas. The lower, the better and the more rewards. Starts at 5.
 * **tilesUnlocked:** The tiles (features) the player can go into from the main menu.
 * **items:** Contains how many of each item the player has. If they have none, the value may either be 0 (if the player had the item before) or undefined (if the player never had the item before).
 * **battles:**
